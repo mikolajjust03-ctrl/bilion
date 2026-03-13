@@ -1,8 +1,8 @@
-# Receipt Scanner App
+# BILION
 
-This project scans receipts and analyzes spending.
+AI-powered receipt scanner and expense analysis app.
 
-## Features
-- Upload receipt photo
+Features:
+- Scan receipts
 - Extract products
-- Track expenses
+- Track spending
